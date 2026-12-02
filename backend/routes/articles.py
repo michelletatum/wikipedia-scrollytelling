@@ -5,11 +5,11 @@ from flask import (
     request
 )
 
-from services.data_loader import (
+from backend.services.data_loader import (
     data_store
 )
 
-from models.serializers import (
+from backend.models.serializers import (
     ARTICLE_COLUMNS
 )
 

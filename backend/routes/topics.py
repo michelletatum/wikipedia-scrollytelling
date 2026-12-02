@@ -4,11 +4,11 @@ from flask import (
     request
 )
 
-from services.data_loader import (
+from backend.services.data_loader import (
     data_store
 )
 
-from services.topic_service import (
+from backend.services.topic_service import (
     TopicService
 )
 
