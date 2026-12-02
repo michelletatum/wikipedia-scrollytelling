@@ -1,0 +1,97 @@
+Topic                           , Article Count, Median Word Count, Median Views, Average Flesch Reading Score, Average SMOG Score, Average Lexical Diversity
+Uncategorized                   ,          5342,            2080.0,       1471.0,                        40.85,              14.64,                     0.416
+Music & Entertainment           ,           803,            1723.0,       2496.0,                        49.06,              13.38,                     0.439
+Film & Theater                  ,           385,            1668.0,       8146.0,                        50.48,              13.24,                     0.452
+Sports & Olympics               ,           265,            1548.0,       1070.0,                        49.31,              13.37,                     0.376
+Zoology                         ,           265,            1782.0,        622.0,                        43.15,              13.98,                     0.438
+Football (Soccer) Clubs         ,           260,            1513.0,       1429.0,                        49.47,              13.69,                     0.397
+Law & Economics                 ,           258,            2196.0,       1718.0,                        37.04,              15.32,                     0.394
+Literature                      ,           207,            1809.0,       1388.0,                        47.29,              13.59,                     0.442
+United States Politics          ,           198,            3170.0,       2361.0,                        35.33,              15.37,                     0.398
+Classical Music                 ,           196,            1572.0,        359.0,                        42.88,              14.51,                     0.45
+Contemporary Visual Arts        ,           195,            1533.0,        214.0,                        37.46,              15.21,                     0.451
+Biomedical Science              ,           186,            1696.0,       2174.0,                        30.35,              15.67,                     0.408
+Computing Infrastructure        ,           180,            2109.0,       3674.0,                        38.45,              14.72,                     0.395
+Video Games                     ,           178,            4045.0,       6806.0,                        47.57,              13.81,                     0.395
+Rail Transport                  ,           166,            1795.0,        502.0,                        48.88,              13.46,                     0.393
+Naval History                   ,           166,            1698.0,        286.0,                        53.04,              12.78,                     0.413
+Physics & Mathematics           ,           165,            2029.0,       2337.0,                        39.26,              14.87,                     0.344
+Religion                        ,           160,            5597.0,       3188.0,                        41.79,              14.69,                     0.395
+Educational Institutions        ,           154,            1904.0,       1332.0,                        35.83,              15.0 ,                     0.416
+United States Geography         ,           142,            2867.0,       1848.0,                        54.47,              11.94,                     0.383
+United States Historical Figures,           141,            1693.0,        199.0,                        45.83,              13.67,                     0.428
+Electoral Politics              ,           141,            2789.0,       1830.0,                        33.35,              16.24,                     0.389
+Chinese History                 ,           133,            1922.0,        719.0,                        45.66,              14.0 ,                     0.418
+Motorsports                     ,           131,            2577.0,       2878.0,                        54.95,              12.41,                     0.37
+Islamic Politics                ,           125,            5287.0,       2250.0,                        37.76,              15.13,                     0.404
+Crime                           ,           121,            2811.0,       8480.0,                        47.14,              13.75,                     0.404
+Botany                          ,           109,             991.0,        400.0,                        44.34,              13.3 ,                     0.46
+Television & Broadcasting       ,           109,            2098.0,       1353.0,                        42.8 ,              14.42,                     0.413
+Nobility & Aristocracy          ,           105,            1718.0,        338.0,                        49.73,              13.16,                     0.417
+Gender & Society                ,           104,            5720.0,       8766.0,                        35.76,              15.38,                     0.4
+British Geography               ,           104,            1757.0,        611.0,                        54.7 ,              12.4 ,                     0.424
+Classical Antiquity             ,           101,            2447.0,       1688.0,                        42.23,              14.6 ,                     0.418
+Football Club Seasons           ,           100,            2671.0,       1589.0,                        53.83,              12.88,                     0.381
+Languages & Linguistics         ,            99,            1986.0,        447.0,                        43.87,              14.08,                     0.424
+Automotive Engineering          ,            98,            3224.0,       8328.0,                        48.54,              13.46,                     0.393
+Television Series               ,            96,            1969.0,       5683.0,                        52.05,              12.88,                     0.411
+South American Geography        ,            91,            2473.0,        909.0,                        39.3 ,              14.97,                     0.43
+College Basketball              ,            90,            3196.0,        910.0,                        51.03,              13.27,                     0.36
+Military Units                  ,            88,            2932.0,        171.0,                        41.95,              15.37,                     0.356
+Architecture                    ,            87,            2207.0,       1332.0,                        48.77,              13.47,                     0.405
+Middle Eastern History          ,            86,            2390.0,       2713.0,                        44.78,              14.12,                     0.404
+American Football (NFL)         ,            85,             919.0,       2160.0,                        57.59,              11.96,                     0.391
+Australian Geography            ,            84,            1820.0,        221.0,                        47.04,              13.67,                     0.405
+Indian Cinema                   ,            84,            1707.0,      13797.0,                        52.93,              12.53,                     0.449
+Roads & Transportation          ,            83,            1753.0,        238.0,                        55.14,              12.5 ,                     0.34
+Nazi Germany                    ,            82,            1780.0,       2092.0,                        44.19,              14.07,                     0.425
+Reality Television              ,            82,            2072.0,       5321.0,                        47.74,              13.72,                     0.385
+Ice Hockey                      ,            79,            2488.0,       1318.0,                        54.39,              12.72,                     0.372
+Professional Wrestling          ,            79,            2491.0,       5669.0,                        47.7 ,              13.82,                     0.365
+Cultures & Language             ,            78,            4638.0,       1581.0,                        43.09,              14.36,                     0.395
+Rugby                           ,            77,            1749.0,        505.0,                        53.7 ,              12.83,                     0.387
+Psychology                      ,            75,            2098.0,       3294.0,                        28.46,              15.94,                     0.391
+European Municipal Geography    ,            74,            1738.0,        167.0,                        51.27,              12.85,                     0.413
+Food & Beverage Industry        ,            74,            1363.0,        940.0,                        48.15,              13.57,                     0.435
+Comic Books                     ,            73,            5670.0,      24503.0,                        48.29,              13.4 ,                     0.406
+Commonwealth Politics           ,            73,            2000.0,        648.0,                        37.87,              15.43,                     0.402
+South Asian Geography           ,            72,            1608.0,        913.0,                        47.57,              13.29,                     0.413
+Natural Disasters               ,            71,            4611.0,       1968.0,                        45.32,              13.78,                     0.357
+British Politics                ,            67,            1735.0,       1000.0,                        41.51,              14.94,                     0.426
+Professional Basketball (NBA)   ,            67,            1655.0,       2557.0,                        56.65,              12.24,                     0.38
+Military Aviation               ,            66,            2608.0,      10013.0,                        43.59,              14.2 ,                     0.427
+Professional Baseball Players   ,            64,            1646.0,       1248.0,                        61.33,              11.33,                     0.387
+Military Personnel              ,            63,            1722.0,        309.0,                        49.61,              13.47,                     0.409
+NFL Team Seasons                ,            62,            5103.0,       6943.0,                        59.35,              11.87,                     0.354
+Military Aviation Units         ,            62,            2143.0,        408.0,                        46.09,              13.64,                     0.358
+Churches & Cathedrals           ,            60,            1825.0,        230.0,                        47.55,              13.92,                     0.419
+Cricket                         ,            59,            2273.0,        930.0,                        56.12,              12.28,                     0.402
+Korean & Japanese History       ,            59,            1676.0,       1081.0,                        39.15,              15.04,                     0.423
+Anime & Manga                   ,            55,            5587.0,       4704.0,                        49.0 ,              13.29,                     0.401
+Soap Operas                     ,            50,            3840.0,       1596.0,                        56.72,              11.89,                     0.392
+Baseball History                ,            50,            5992.0,       1479.0,                        55.0 ,              12.55,                     0.379
+Astronomy                       ,            50,            1798.0,        948.0,                        42.19,              14.23,                     0.426
+Honors & Awards                 ,            47,            8361.0,        439.0,                        29.64,              14.05,                     0.407
+Combat Sports                   ,            46,            1782.0,       6853.0,                        54.87,              12.6 ,                     0.405
+Renaissance Art                 ,            42,            1850.0,        602.0,                        39.97,              14.89,                     0.439
+Watersheds                      ,            40,            1620.0,        626.0,                        50.15,              12.97,                     0.41
+Israeli-Palestinian Conflict    ,            39,            4449.0,       1359.0,                        32.07,              16.3 ,                     0.398
+Civilian Aviation               ,            38,            2878.0,       3592.0,                        42.58,              14.4 ,                     0.396
+Scuba Diving                    ,            36,            3800.0,       5258.0,                        32.28,              15.88,                     0.374
+Celtic History                  ,            35,            1909.0,       1304.0,                        50.88,              13.14,                     0.421
+Military Vehicles               ,            35,            2489.0,       4838.0,                        50.48,              13.19,                     0.387
+Creative Awards                 ,            34,             866.0,        281.0,                         8.19,              19.72,                     0.487
+Comics Publishing               ,            34,            1868.0,        582.0,                        41.15,              14.49,                     0.443
+California Geography            ,            33,            2628.0,       1675.0,                        40.92,              14.36,                     0.4
+Indian History & Society        ,            33,            5275.0,      19772.0,                        45.06,              13.8 ,                     0.401
+Early Modern European Warfare   ,            33,            3452.0,        741.0,                        46.22,              14.07,                     0.404
+COVID-19 Pandemic               ,            32,            6656.0,       2401.0,                        40.75,              14.77,                     0.359
+Czech Politics                  ,            32,            2030.0,       1652.0,                        33.34,              16.23,                     0.408
+Turkish & Causcaus History      ,            32,            2293.0,       1184.0,                        34.89,              15.49,                     0.419
+Renewable Energy                ,            32,            2780.0,       3714.0,                        36.96,              15.06,                     0.396
+Horse Racing                    ,            32,            1537.0,        210.0,                        59.23,              11.79,                     0.394
+Hinduism & Buddhism             ,            32,            5572.0,       9301.0,                        41.17,              14.58,                     0.4
+Soccer (MLS)                    ,            31,            2448.0,        403.0,                        50.94,              13.48,                     0.395
+Lists of Deaths                 ,            30,            6474.0,        756.0,                        34.0 ,              12.53,                     0.549
+Chemistry                       ,            29,            2279.0,       9882.0,                        28.11,              15.85,                     0.408
+Historical Chronology           ,            16,            5637.0,      11580.0,                        35.51,              14.5 ,                     0.493
