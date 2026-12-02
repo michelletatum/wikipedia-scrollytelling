@@ -70,21 +70,8 @@ function MethodologyVisual() {
 
       {methodSteps.map((step, index) => (
         <div key={step.title}>
-          <div className={`bg-slate-800 border-l-4 ${step.color} square-lg p-3 sm:p-4`}>
-            <div className="flex items-center gap-3">
-              <div className={`${step.color} text-white square-lg w-9 h-9 flex items-center justify-center text-sm font-bold shrink-0`}>
-                {step.color}
-              </div>
-              <div>
-                <h4 className="text-white font-semibold text-sm sm:text-base">
-                  {step.title}
-                </h4>
-                <p className="text-slate-400 text-xs mt-0.5">
-                  {step.subtitle}
-                </p>
-              </div>
-            </div>
-
+          <div className={`bg-slate-800 border-l-4 ${step.color} rounded-lg p-3 sm:p-4`}>
+            
             <div className="flex flex-wrap gap-2 mt-3">
               {step.items.map((item) => (
                 <span key={item} className="text-xs bg-slate-700 text-slate-200 px-2 py-1 rounded-md">
