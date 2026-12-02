@@ -42,11 +42,7 @@ const articleLengths = [
   },
 ];
 
-const readabilityStats = [
-  { value: "44.62", label: "Average Flesch Score" },
-  { value: "14.04", label: "Average SMOG Score" },
-  { value: "3,729", label: "Average Article Length (Words)" },
-];
+
 
 export default function DataSection() {
   return (

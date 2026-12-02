@@ -243,7 +243,7 @@ function KeyFeaturesVisual() {
         <img
           key={item.id}
           src={item.image}
-          alt={item.alt || item.id}
+          // alt={item.alt || item.id}
           className={`
             absolute inset-0
             w-full h-full
@@ -378,11 +378,11 @@ export default function ResultsSection() {
             <td className="px-4 py-3 font-medium text-slate-100">
               {article[0]}
             </td>
-            <td className="px-4 py-3">{article[1].toFixed(2)}</td>
-            <td className="px-4 py-3">{article[2].toFixed(2)}</td>
-            <td className="px-4 py-3">{article[3].toFixed(3)}</td>
+            <td className="px-4 py-3">{Number(article[1]).toFixed(2)}</td>
+            <td className="px-4 py-3">{Number(article[2]).toFixed(2)}</td>
+            <td className="px-4 py-3">{Number(article[3]).toFixed(3)}</td>
             <td className="px-4 py-3 font-semibold text-green-400">
-              {article[4].toFixed(3)}
+              {Number(article[4]).toFixed(3)}
             </td>
           </tr>
         ))}
@@ -418,11 +418,11 @@ export default function ResultsSection() {
             <td className="px-4 py-3 font-medium text-slate-100">
               {article[0]}
             </td>
-            <td className="px-4 py-3">{article[1].toFixed(2)}</td>
-            <td className="px-4 py-3">{article[2].toFixed(2)}</td>
-            <td className="px-4 py-3">{article[3].toFixed(3)}</td>
+            <td className="px-4 py-3">{Number(article[1]).toFixed(2)}</td>
+            <td className="px-4 py-3">{Number(article[2]).toFixed(2)}</td>
+            <td className="px-4 py-3">{Number(article[3]).toFixed(3)}</td>
             <td className="px-4 py-3 font-semibold text-red-400">
-              {article[4].toFixed(3)}
+              {Number(article[4]).toFixed(3)}
             </td>
           </tr>
         ))}

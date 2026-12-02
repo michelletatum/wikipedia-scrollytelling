@@ -1,4 +1,3 @@
-import SectionContainer from "../SectionContainer";
 
 export default function MapSection() {
   return (

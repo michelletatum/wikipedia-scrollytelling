@@ -36,7 +36,6 @@ export default function BertopicControls(props: Props) {
         : "bg-slate-100 text-slate-600 hover:bg-slate-200"
     }`;
 
-  const scoreRange = props.maxScore - props.minScore;
 
   return (
     <div className="space-y-5">
