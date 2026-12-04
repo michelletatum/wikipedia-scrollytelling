@@ -86,47 +86,7 @@ export default function HeroSection() {
           Which topics are most strongly associated with high readability, and do these topics have any similarities with high readership topics?
         </p>
 
-        {/* <div
-          className="
-            mt-10
-            flex
-            flex-col
-            items-center
-            justify-center
-            gap-4
-            text-slate-300
-            md:flex-row
-          "
-        >
-          <div className="rounded-lg border border-slate-700 px-5 py-3">
-            📖 Readability Analysis
-          </div>
-
-          <div className="rounded-lg border border-slate-700 px-5 py-3">
-            🧠 Topic Modeling
-          </div>
-
-          <div className="rounded-lg border border-slate-700 px-5 py-3">
-            📈 Readership Insights
-          </div>
-        </div> */}
-
         <div className="mt-12 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-          {/* <a
-            href="#analysis"
-            className="
-              rounded-xl
-              bg-indigo-600
-              px-6
-              py-3
-              font-semibold
-              transition
-              hover:bg-indigo-500
-            "
-          >
-            Explore the Analysis
-          </a> */}
-
           <a
             href="https://mtatum.w3.uvm.edu"
             className="

@@ -42,14 +42,6 @@ export default function BertopicSection() {
   const [selectedArticle, setSelectedArticle] =
     useState<Article | null>(null);
   
-  // Remove articles with missing age or view data
-  // const validArticles = articles.filter(
-  //   (article) =>
-  //   article.article_age_days != null &&
-  //   article.total_views_2015_2025 != null
-  //   );
-  
-
   const [viewMode, setViewMode] = useState("topic");
 
   const [search, setSearch] = useState("");
@@ -157,10 +149,6 @@ export default function BertopicSection() {
     }
   }, [activeStep]);
 
-
-
-
-
  // Calculate readability score distribution
 const sortedScores = articles
   .map((article) => article.overall_score)
@@ -212,22 +200,6 @@ const filteredArticles = articles.filter((article) => {
 
   return matchesSearch && matchesScore;
 });
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
   // Available topics
   const availableTopics = Array.from(

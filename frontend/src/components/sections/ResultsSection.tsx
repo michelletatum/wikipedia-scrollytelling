@@ -2,10 +2,6 @@
 import { useEffect, useState } from "react";
 import SectionContainer from "../SectionContainer";
 
-// ==========================================
-// 1. DATA
-// ==========================================
-
 const fleschBuckets = [
   { label: "Very difficult", count: 1673, percent: 11.32, color: "bg-rose-700" },
   { label: "Difficult", count: 8050, percent: 54.48, color: "bg-rose-500" },
@@ -53,11 +49,6 @@ const coefficients = [
   },
 ];
 
-// ==========================================
-// 2. SCROLL IMAGE DATA
-// Replace placeholder filenames with actual files
-// ==========================================
-
 const visualSlides = [
   {
     id: "overview",
@@ -89,13 +80,8 @@ const visualSlides = [
 
   {
     id: "answer",
-    // image: "/images/text_characteristics_scatter.png",
   },
 ];
-
-// ==========================================
-// 3. DISTRIBUTION CHART
-// ==========================================
 
 function DistributionChart({ title, buckets }: any) {
   return (
@@ -137,9 +123,6 @@ function DistributionChart({ title, buckets }: any) {
   );
 }
 
-// ==========================================
-// 4. REGRESSION CHART
-// ==========================================
 
 function CoefficientChart() {
   const maxMagnitude = 0.65;
@@ -199,10 +182,7 @@ function CoefficientChart() {
   );
 }
 
-// ==========================================
-// 5. STICKY SCROLL VISUAL
-// ==========================================
-
+//  STICKY SCROLL VISUAL
 
 function KeyFeaturesVisual() {
   const [activeSlide, setActiveSlide] = useState(0);
@@ -537,11 +517,7 @@ export default function ResultsSection() {
       The most readable topics did not overlap significantly with the most popular topics,
       suggesting that topic popularity and readability are not strongly related.
     </p>
-
-
   </div>
-
-
         
       </div>
     </SectionContainer>

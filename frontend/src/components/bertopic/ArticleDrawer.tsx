@@ -27,7 +27,6 @@ export default function ArticleDrawer({ article }: Props) {
     { label: "Locations", value: article.num_locations },
     { label: "Events", value: article.num_events },
     { label: "Overall score", value: article.overall_score },
-    // { label: "Age", value: article.article_age_days  },
   ];
 
   return (

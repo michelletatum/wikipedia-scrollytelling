@@ -15,11 +15,8 @@ interface Props {
   availableTopics: string[];
 
   // Readability slider
-  // scoreThreshold: number;
-  // setScoreThreshold: (value: number) => void;
   minScore: number;
   maxScore: number;
-
   // Article counts
   filteredCount: number;
   totalCount: number;
@@ -155,10 +152,6 @@ export default function BertopicControls(props: Props) {
           <h4 className="text-sm font-semibold text-white">
             Readability Score
           </h4>
-
-          {/* <span className="text-sm font-bold text-violet-300 tabular-nums">
-  {props.scoreThreshold.toFixed(2)}
-</span> */}
 
         </div>
 

@@ -143,8 +143,6 @@ export default function MethodsSection() {
     >
       <div className="space-y-10 text-slate-700">
 
-  
-
         {/* 1. Feature extraction */}
         <div>
           <h3 className="text-xl font-semibold text-sky-100 mb-3">
@@ -311,9 +309,6 @@ export default function MethodsSection() {
         </div>
 
 
-
-
-
         {/* 6. BERTopic */}
         <div>
           <h3 className="text-xl font-semibold text-pink-300 mb-3">
@@ -327,39 +322,26 @@ export default function MethodsSection() {
 
           <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-4">
 
-            <div>
-              {/* <p className="text-sm font-semibold text-slate-900">
-                
-              </p> */}
+            <div>                
               <p className="text-sm mt-1">
                 Embedding Model: all-mpnet-base-v2
               </p>
             </div>
 
             <div className="border-t border-slate-200 pt-3">
-              {/* <p className="text-sm font-semibold text-slate-900">
-                
-              </p> */}
+
               <p className="text-sm mt-1">
                 Vectorization: Scikit-learn CountVectorizer
               </p>
             </div>
 
             <div className="border-t border-slate-200 pt-3">
-              {/* <p className="text-sm font-semibold text-slate-900">
-                Document Preparation
-              </p> */}
               <p className="text-sm mt-1">
                 Text selection: First 250 words of each article
               </p>
             </div>
 
           </div>
-
-          {/* <p className="mt-4">
-            Topic-level median Flesch, SMOG, TTR, and overall
-            readability scores were compared with corpus averages.
-          </p> */}
 
           
           <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 mt-4">
@@ -376,9 +358,6 @@ export default function MethodsSection() {
                   <p className="font-semibold text-slate-900">
                     Easier than average: Positive differences (0.1 to 0.8).
                   </p>
-                  {/* <p className="text-slate-600">
-                    
-                  </p> */}
                 </div>
               </div>
 
@@ -388,9 +367,6 @@ export default function MethodsSection() {
                   <p className="font-semibold text-slate-900">
                     More difficult than average: Negative differences (-0.1 to -2).
                   </p>
-                  {/* <p className="text-slate-600">
-                    
-                  </p> */}
                 </div>
               </div>
 
@@ -400,9 +376,6 @@ export default function MethodsSection() {
                   <p className="font-semibold text-slate-900">
                     Close to corpus average: Differences within approximately ±0.99.
                   </p>
-                  {/* <p className="text-slate-600">
-                    
-                  </p> */}
                 </div>
               </div>
 

@@ -113,30 +113,6 @@ export default function DataSection() {
               ))}
             </div>
           </div>
-
-          {/* Readability statistics */}
-          {/* <div className="bg-slate-800 border border-slate-700 rounded-xl p-4">
-            <h4 className="text-white font-semibold text-sm mb-3">
-              Readability & Article Characteristics
-            </h4>
-
-            <div className="grid grid-cols-3 gap-2">
-              {readabilityStats.map((item) => (
-                <div
-                  key={item.label}
-                  className="text-center min-w-0"
-                >
-                  <p className="text-lg sm:text-xl font-bold text-cyan-400">
-                    {item.value}
-                  </p>
-                  <p className="text-xs text-slate-400 mt-1">
-                    {item.label}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div> */}
-
         </div>
       }
     >
@@ -165,7 +141,6 @@ export default function DataSection() {
             <div className="border border-slate-200 rounded-xl p-4 bg-slate-50">
               <div className="flex items-center gap-2 mb-2">
                 <div className="bg-indigo-100 text-indigo-600 p-2 rounded-lg">
-                  {/* <span className="text-lg">📚</span> */}
                 </div>
 
                 <h4
@@ -218,7 +193,6 @@ export default function DataSection() {
             <div className="border border-slate-200 rounded-xl p-4 bg-slate-50">
               <div className="flex items-center gap-2 mb-2">
                 <div className="bg-cyan-100 text-cyan-600 p-2 rounded-lg">
-                  {/* <span className="text-lg"></span> */}
                 </div>
 
                   <h4
