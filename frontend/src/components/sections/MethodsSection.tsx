@@ -223,7 +223,7 @@ export default function MethodsSection() {
           <h3 className="text-xl font-semibold text-slate-100 mb-3">
             Log Transformations
           </h3>
-          <p className="mb-3">
+          <p className="mb-3 text-slate-100">
             Natural logarithms were applied to reduce skew
             in article views and age.  Linear regression modeled log-transformed views
             against log-transformed article age. The resulting
@@ -262,7 +262,7 @@ export default function MethodsSection() {
           <div className="grid grid-cols-2 gap-3">
             <div className="bg-slate-50 border border-slate-200 rounded-xl p-4">
               <p className="text-2xl font-bold text-slate-900">336</p>
-              <p className="text-sm text-slate-800 mt-2">
+              <p className="text-sm text-red-800 mt-2">
                 Observations removed
               </p>
             </div>
@@ -271,7 +271,7 @@ export default function MethodsSection() {
               <p className="text-2xl font-bold text-emerald-600">
                 14,776
               </p>
-              <p className="text-sm text-slate-800 mt-2">
+              <p className="text-sm text-emerald-800 mt-2">
                 Final analytical sample
               </p>
             </div>
@@ -284,7 +284,7 @@ export default function MethodsSection() {
             Readability Index
           </h3>
 
-          <p className="mb-3">
+          <p className="mb-3 text-slate-100">
             Flesch, SMOG, and TTR were standardized using
             Scikit-learn StandardScaler. Regression coefficients
             were extracted to construct the overall readability score.
@@ -312,7 +312,7 @@ export default function MethodsSection() {
             Topic Modeling: BERTopic
           </h3>
 
-          <p className="mb-4">
+          <p className="mb-4 text-slate-100">
             BERTopic combines transformer embeddings, clustering,
             and c-TF-IDF to identify semantically related articles.
           </p>

@@ -274,13 +274,13 @@ export default function ResultsSection() {
             Readability Overview
           </h3>
 
-          <p>
+          <p className="text-slate-100">
             Most Wikipedia articles were rated difficult to read.
             Only 7.46% of articles were standard or easier according
             to Flesch, compared with 13.74% according to SMOG.
           </p>
 
-          <p>
+          <p className="text-slate-100">
             Average scores were 41.80 for Flesch, 14.37 for SMOG,
             and 0.411 for lexical diversity (TTR).
           </p>
@@ -309,7 +309,7 @@ export default function ResultsSection() {
             Readability Distributions
           </h3> */}
 
-          <p className="mb-4">
+          <p className="mb-4 text-slate-100">
             Both metrics indicate that the majority of articles
             fall within the difficult or fairly difficult categories.
           </p>
@@ -334,7 +334,7 @@ export default function ResultsSection() {
 
           <CoefficientChart />
 
-          <p className="text-sm mt-4">
+          <p className="text-sm mt-4 text-slate-100">
             Despite statistical significance, the relationships
             involving Flesch and SMOG appeared relatively weak
             when visualized against readership. 
@@ -441,7 +441,7 @@ export default function ResultsSection() {
     Named Entity Analysis
   </h3>
 
-  <p>
+  <p className="text-slate-100">
     A correlation analysis indicated a mild positive relationship
     between total entity counts and readership. The following
     chart compares the average overall scores of the most
@@ -504,7 +504,7 @@ export default function ResultsSection() {
 
   </div>
 
-  <p className="text-sm mt-3">
+  <p className="text-sm mt-3 text-slate-100">
     Articles containing "James" had the highest average overall score (0.244),
     while articles containing "BC" had the lowest (-0.109). These associations
     do not establish causation.
@@ -519,7 +519,7 @@ export default function ResultsSection() {
       Did we answer the research questions?
     </h3>
 
-    <p>
+    <p className="text-slate-100">
       The analysis suggests that the selected readability characteristics are associated with
        readership of Wikipedia articles, but the relationships, positive or negative, are relatively weak.
     </p>
@@ -528,12 +528,12 @@ export default function ResultsSection() {
       The most readable topics were "Roads & Transportation" and "Physics & Mathematics",
       while the least readable topics were "Lists of Deaths" and "European Municipal Geography". 
     </p> */}
-    <p className="text-sm mt-3">
+    <p className="text-sm mt-3 text-slate-100">
       Of the top 20 most readable topics, only 3 overlapped with the top 20 most popular topics 
       (NFL Team Seasons, Professional Wrestling, and Scuba Diving).
     </p>
 
-    <p className="text-sm mt-3">
+    <p className="text-sm mt-3 text-slate-100">
       The most readable topics did not overlap significantly with the most popular topics,
       suggesting that topic popularity and readability are not strongly related.
     </p>

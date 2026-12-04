@@ -144,11 +144,8 @@ export default function DataSection() {
 
         {/* Introduction */}
         <div>
-          {/* <h3 className="text-lg font-semibold text-white mb-2">
-            Dataset Overview
-          </h3> */}
-
-          <p className="leading-relaxed">
+        
+          <p className="leading-relaxed text-slate-100">
             15,400 Wikipedia articles were initially
             collected for analysis. Following the data processing
             and cleaning steps, 14,776 articles remained in the
