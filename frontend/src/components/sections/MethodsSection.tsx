@@ -70,7 +70,11 @@ function MethodologyVisual() {
 
       {methodSteps.map((step, index) => (
         <div key={step.title}>
-          <div className={`bg-slate-800 border-l-4 ${step.color} rounded-lg p-3 sm:p-4`}>
+          <div className={"bg-slate-800 border-l-4 ${step.color} rounded-lg p-3 sm:p-4"}>
+
+             <h4 className="text-lg font-semibold text-white">
+              {step.title}
+            </h4>
             
             <div className="flex flex-wrap gap-2 mt-3">
               {step.items.map((item) => (
@@ -149,7 +153,7 @@ export default function MethodsSection() {
               <h4 className="font-semibold text-slate-900 mb-2">
                 Flesch Reading Ease
               </h4>
-              <p className="text-sm color-slate-700">
+              <p className="text-sm text-slate-700">
                 Measures readability using sentence length and
                 syllables per word. Higher scores indicate easier text. Calculated on full article text.
               </p>
@@ -166,7 +170,7 @@ export default function MethodsSection() {
               <h4 className="font-semibold text-slate-900 mb-2">
                 SMOG
               </h4>
-              <p className="text-sm color-slate-700">
+              <p className="text-sm text-slate-700">
                 Estimates text complexity based on polysyllabic words.
                 Higher scores indicate greater complexity. Requires at least 30 sentences for statistical validity. Calculated on full article text.
               </p>
@@ -183,7 +187,7 @@ export default function MethodsSection() {
               <h4 className="font-semibold text-slate-900 mb-2">
                 Type-Token Ratio (TTR)
               </h4>
-              <p className="text-sm color-slate-700">
+              <p className="text-sm text-slate-700">
                 Measures lexical diversity using NLTK tokenization.
                 Calculated on the first 1,500 words to reduce
                 article-length effects.
@@ -197,7 +201,7 @@ export default function MethodsSection() {
               <h4 className="font-semibold text-slate-900 mb-2">
                 Named Entity Recognition
               </h4>
-              <p className="text-sm color-slate-700">
+              <p className="text-sm text-slate-700">
                 Extract entities in the first 1,500
                 words of each article.
               </p>

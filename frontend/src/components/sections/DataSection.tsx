@@ -183,7 +183,7 @@ export default function DataSection() {
                 </h4>
               </div>
 
-              <p className="text-sm leading-relaxed mb-3 color-slate-700">
+              <p className="text-sm leading-relaxed mb-3 text-slate-700">
                 Used to retrieve Wikipedia article metadata
                 and content required for the analysis.
               </p>
@@ -236,7 +236,7 @@ export default function DataSection() {
                 </h4>
               </div>
 
-              <p className="text-sm leading-relaxed mb-3 color-slate-700">
+              <p className="text-sm leading-relaxed mb-3 text-slate-700">
                 Used to retrieve article popularity and
                 readership information.
               </p>
