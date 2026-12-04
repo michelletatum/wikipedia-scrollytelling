@@ -9,7 +9,7 @@ ValidationSection() {
     <SectionContainer
       title="Validation and Project Challenges"
     >
-      <h1>Validation</h1>
+      <h4>Validation</h4>
       <p>
         100 random articles were chosen from the full dataset. 
         Readability scores, NER (values only), and topics were 
@@ -39,7 +39,7 @@ ValidationSection() {
         Topics are far from perfect - Catalonia is not in South America!
       </p>
 
-      <h1>Project Limitations</h1>
+      <h4>Project Limitations</h4>
       <p>
         Pageviews is a popularity metric, not a sign of article quality. The number of views 
         does not track that the article was actually read - only opened. The pageviews API call
