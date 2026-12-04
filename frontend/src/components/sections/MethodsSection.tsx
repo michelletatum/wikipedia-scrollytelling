@@ -149,7 +149,7 @@ export default function MethodsSection() {
               <h4 className="font-semibold text-slate-900 mb-2">
                 Flesch Reading Ease
               </h4>
-              <p className="text-sm">
+              <p className="text-sm color-slate-700">
                 Measures readability using sentence length and
                 syllables per word. Higher scores indicate easier text. Calculated on full article text.
               </p>
@@ -166,7 +166,7 @@ export default function MethodsSection() {
               <h4 className="font-semibold text-slate-900 mb-2">
                 SMOG
               </h4>
-              <p className="text-sm">
+              <p className="text-sm color-slate-700">
                 Estimates text complexity based on polysyllabic words.
                 Higher scores indicate greater complexity. Requires at least 30 sentences for statistical validity. Calculated on full article text.
               </p>
@@ -183,7 +183,7 @@ export default function MethodsSection() {
               <h4 className="font-semibold text-slate-900 mb-2">
                 Type-Token Ratio (TTR)
               </h4>
-              <p className="text-sm">
+              <p className="text-sm color-slate-700">
                 Measures lexical diversity using NLTK tokenization.
                 Calculated on the first 1,500 words to reduce
                 article-length effects.
@@ -197,7 +197,7 @@ export default function MethodsSection() {
               <h4 className="font-semibold text-slate-900 mb-2">
                 Named Entity Recognition
               </h4>
-              <p className="text-sm">
+              <p className="text-sm color-slate-700">
                 Extract entities in the first 1,500
                 words of each article.
               </p>
@@ -258,7 +258,7 @@ export default function MethodsSection() {
           <div className="grid grid-cols-2 gap-3">
             <div className="bg-slate-50 border border-slate-200 rounded-xl p-4">
               <p className="text-2xl font-bold text-slate-100">336</p>
-              <p className="text-xs text-slate-600 mt-1">
+              <p className="text-xs text-slate-900 mt-1">
                 Observations removed
               </p>
             </div>
@@ -267,7 +267,7 @@ export default function MethodsSection() {
               <p className="text-2xl font-bold text-emerald-600">
                 14,776
               </p>
-              <p className="text-xs text-slate-600 mt-1">
+              <p className="text-xs text-slate-900 mt-1">
                 Final analytical sample
               </p>
             </div>
