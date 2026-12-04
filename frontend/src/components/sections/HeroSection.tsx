@@ -36,6 +36,13 @@ export default function HeroSection() {
           Which topics are most strongly associated with high readability, and do these topics have any similarities with high readership topics?  
         </p>
 
+        <h4>
+          Created for CS 5909 Natural Language Processing by Michelle Tatum in Fall 2024 at the University of Vermont
+        </h4>
+
+        <h4>
+          To follow along, visit: mtatum.w3.uvm.edu
+         </h4>
       </div>
 
     </section>
