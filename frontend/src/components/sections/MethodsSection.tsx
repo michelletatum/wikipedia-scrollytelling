@@ -3,24 +3,28 @@ import SectionContainer from "../SectionContainer";
 const methodSteps = [
   {
     title: "Feature Extraction",
+    borderClass: "border-sky-400",
     subtitle: "textstat, NLTK, SpaCy",
     color: "border-sky-400",
     items: ["Flesch", "SMOG", "TTR", "NER"],
   },
   {
     title: "Data Transformation",
+    borderClass: "border-violet-400",
     subtitle: "numpy, pandas",
     color: "border-violet-400",
     items: ["Log views", "Log age"],
   },
   {
     title: "Standardization & Readability Score",
+    borderClass: "border-amber-400",
     subtitle: "sklearn LinearRegression StandardScalar",
     color: "border-amber-400",
     items: ["Article age", "Views", "Adjusted views"],
   },
   {
     title: "Topic Modeling",
+    borderClass: "border-pink-400",
     subtitle: "BERTopic",
     color: "border-pink-400",
     items: ["Embeddings", "Clustering", "Topics"],
@@ -70,7 +74,7 @@ function MethodologyVisual() {
 
       {methodSteps.map((step, index) => (
         <div key={step.title}>
-          <div className={`bg-slate-800 border-l-4 ${step.color} rounded-lg p-3 sm:p-4`}>
+          <div className={`bg-slate-800 border-l-4 ${step.borderClass} rounded-lg p-3 sm:p-4`}>
 
              <h4 className="text-lg font-semibold text-white">
               {step.title}
