@@ -259,7 +259,7 @@ export default function MethodsSection() {
 
         {/* 4. Analytical sample */}
         <div>
-          <h3 className="text-xl font-semibold text-slate-100 mb-3">
+          <h3 className="text-xl font-semibold text-amber-300 mb-3">
             Analytical Sample
           </h3>
 
@@ -284,8 +284,8 @@ export default function MethodsSection() {
 
         {/* 5. Readability index */}
         <div>
-          <h3 className="text-xl font-semibold text-slate-100 mb-3">
-            Readability Index
+          <h3 className="text-xl font-semibold text-amber-100 mb-3">
+            Readability Score Calculation
           </h3>
 
           <p className="mb-3 text-slate-100">
@@ -310,9 +310,13 @@ export default function MethodsSection() {
 
         </div>
 
+
+
+
+
         {/* 6. BERTopic */}
         <div>
-          <h3 className="text-xl font-semibold text-slate-100 mb-3">
+          <h3 className="text-xl font-semibold text-pink-300 mb-3">
             Topic Modeling: BERTopic
           </h3>
 
@@ -357,10 +361,10 @@ export default function MethodsSection() {
             readability scores were compared with corpus averages.
           </p> */}
 
-          {/* Topic interpretation */}
+          Topic interpretation
           <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 mt-4">
             <h4 className="font-semibold text-slate-900 mb-3">
-              Topic Readability Interpretation
+             Topic Readability Interpretation
             </h4>
 
             <div className="space-y-3 text-sm">
