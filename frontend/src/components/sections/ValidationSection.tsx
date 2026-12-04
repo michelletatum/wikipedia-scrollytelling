@@ -77,7 +77,7 @@ import SectionContainer from "../SectionContainer";
 export default function ValidationSection() {
   return (
     <SectionContainer title="Validation & Project Challenges"
-    
+      fullWidth
       >
      
 
