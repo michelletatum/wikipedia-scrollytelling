@@ -76,8 +76,65 @@ import SectionContainer from "../SectionContainer";
 
 export default function ValidationSection() {
   return (
-    <SectionContainer title="Validation & Project Challenges">
-      {/* Summary Stats */}
+    <SectionContainer title="Validation & Project Challenges"
+    
+      >
+     
+
+      {/* Validation */}
+      <div className="bg-white rounded-xl border p-6 mb-8 shadow-sm">
+        <h3 className="text-xl font-semibold mb-4 text-slate-800">
+          Validation Methodology
+        </h3>
+
+        <p className="mb-4 text-slate-800">
+          A random sample of 100 articles was selected from the full
+          dataset. Readability metrics, entity extraction results,
+          and topic classifications were manually evaluated and
+          compared with project outputs.
+        </p>
+
+        <div className="grid md:grid-cols-2 gap-4 my-6">
+          <div className="bg-slate-50 rounded-lg p-4">
+            <h4 className="font-semibold mb-2 text-slate-800">
+              Readability Metrics
+            </h4>
+            <p className="text-slate-800">
+              Flesch and SMOG scores showed strong agreement with
+              independently calculated values.
+            </p>
+            <p className="mt-2 text-sm text-gray-600">
+              TTR / Lexical Diversity demonstrated only moderate
+              agreement.
+            </p>
+          </div>
+
+          <div className="bg-slate-50 rounded-lg p-4">
+            <h4 className="font-semibold mb-2 text-slate-800">
+              Named Entity Recognition
+            </h4>
+            <p className="text-slate-800">
+              Location entities produced the most accurate results.
+            </p>
+            <p className="mt-2 text-sm text-gray-600">
+              Event entities showed the weakest performance.
+            </p>
+          </div>
+        </div>
+
+        <div className="bg-amber-50 border-l-4 border-amber-400 p-4 rounded">
+          <h4 className="font-semibold text-amber-900 mb-1">
+            Topic Modeling Errors
+          </h4>
+          <p className="text-amber-800">
+            Some classifications were clearly incorrect. For example,
+           a subset of articles related to Spain were grouped with
+            South American topics. 
+          </p>
+        </div>
+      </div>
+
+       {/* Summary Stats */}
       <div className="grid md:grid-cols-3 gap-4 mb-8">
         <div className="bg-green-50 border border-green-200 rounded-lg p-4">
           <p className="text-sm text-green-700 font-medium">
@@ -93,7 +150,7 @@ export default function ValidationSection() {
           <p className="text-sm text-blue-700 font-medium">
             Cohen's Kappa
           </p>
-          <p className="text-3xl font-bold text-blue-900">0.58</p>
+          <p className="text-3xl font-bold text-blue-900">0.5723</p>
           <p className="text-sm text-gray-600">
             Moderate agreement beyond chance
           </p>
@@ -106,60 +163,6 @@ export default function ValidationSection() {
           <p className="text-3xl font-bold text-purple-900">100</p>
           <p className="text-sm text-gray-600">
             Randomly selected articles
-          </p>
-        </div>
-      </div>
-
-      {/* Validation */}
-      <div className="bg-white rounded-xl border p-6 mb-8 shadow-sm">
-        <h3 className="text-xl font-semibold mb-4">
-          Validation Methodology
-        </h3>
-
-        <p className="mb-4">
-          A random sample of 100 articles was selected from the full
-          dataset. Readability metrics, entity extraction results,
-          and topic classifications were manually evaluated and
-          compared with project outputs.
-        </p>
-
-        <div className="grid md:grid-cols-2 gap-4 my-6">
-          <div className="bg-slate-50 rounded-lg p-4">
-            <h4 className="font-semibold mb-2">
-              Readability Metrics
-            </h4>
-            <p>
-              Flesch and SMOG scores showed strong agreement with
-              independently calculated values.
-            </p>
-            <p className="mt-2 text-sm text-gray-600">
-              TTR / Lexical Diversity demonstrated only moderate
-              correlation.
-            </p>
-          </div>
-
-          <div className="bg-slate-50 rounded-lg p-4">
-            <h4 className="font-semibold mb-2">
-              Named Entity Recognition
-            </h4>
-            <p>
-              Location entities produced the most accurate results.
-            </p>
-            <p className="mt-2 text-sm text-gray-600">
-              Event entities showed the weakest performance.
-            </p>
-          </div>
-        </div>
-
-        <div className="bg-amber-50 border-l-4 border-amber-400 p-4 rounded">
-          <h4 className="font-semibold text-amber-900 mb-1">
-            Notable Topic Modeling Error
-          </h4>
-          <p className="text-amber-800">
-            Some classifications were clearly incorrect. For example,
-            articles related to Catalonia were occasionally grouped
-            with South American topics, highlighting limitations in
-            topic inference accuracy.
           </p>
         </div>
       </div>
@@ -193,7 +196,7 @@ export default function ValidationSection() {
 
           <div className="bg-slate-800 rounded-lg p-4">
             <h4 className="font-semibold mb-2">
-              Model Assumptions
+              Regression Model Limitations
             </h4>
             <p className="text-slate-300">
               Combining Flesch, SMOG, and TTR into a single
@@ -204,7 +207,7 @@ export default function ValidationSection() {
 
           <div className="bg-slate-800 rounded-lg p-4">
             <h4 className="font-semibold mb-2">
-              🌍 Language Bias
+              Language Bias
             </h4>
             <p className="text-slate-300">
               Non-English content may be inaccurately evaluated
@@ -214,16 +217,7 @@ export default function ValidationSection() {
           </div>
         </div>
 
-        <div className="mt-6 bg-red-950 border border-red-800 rounded-lg p-4">
-          <h4 className="font-semibold text-red-300 mb-2">
-            Important Caveat
-          </h4>
-          <p className="text-red-100">
-            This dataset represents only a subset of Wikipedia.
-            Conclusions should not be interpreted as describing
-            Wikipedia as a whole.
-          </p>
-        </div>
+        
       </div>
     </SectionContainer>
   );

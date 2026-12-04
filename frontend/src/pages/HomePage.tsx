@@ -35,8 +35,9 @@ export default function HomePage() {
 
       <BertopicSection />
 
+<div className="col-span-full">
       <ValidationSection />
-
+</div>
       <MapSection />
 
     </div>
