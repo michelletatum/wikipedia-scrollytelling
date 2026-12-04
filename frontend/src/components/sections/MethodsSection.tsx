@@ -261,7 +261,7 @@ export default function MethodsSection() {
 
           <div className="grid grid-cols-2 gap-3">
             <div className="bg-slate-50 border border-slate-200 rounded-xl p-4">
-              <p className="text-2xl font-bold text-slate-100">336</p>
+              <p className="text-2xl font-bold text-slate-900">336</p>
               <p className="text-sm text-slate-800 mt-2">
                 Observations removed
               </p>
