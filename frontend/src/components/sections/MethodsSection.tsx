@@ -14,7 +14,7 @@ const methodSteps = [
     items: ["Log views", "Log age"],
   },
   {
-    title: "Standardization & Readability Index",
+    title: "Standardization & Readability Score",
     subtitle: "sklearn LinearRegression StandardScalar",
     color: "border-amber-400",
     items: ["Article age", "Views", "Adjusted views"],
@@ -70,7 +70,7 @@ function MethodologyVisual() {
 
       {methodSteps.map((step, index) => (
         <div key={step.title}>
-          <div className={"bg-slate-800 border-l-4 ${step.color} rounded-lg p-3 sm:p-4"}>
+          <div className={`bg-slate-800 border-l-4 ${step.color} rounded-lg p-3 sm:p-4`}>
 
              <h4 className="text-lg font-semibold text-white">
               {step.title}
@@ -143,7 +143,7 @@ export default function MethodsSection() {
 
         {/* 1. Feature extraction */}
         <div>
-          <h3 className="text-xl font-semibold text-slate-100 mb-3">
+          <h3 className="text-xl font-semibold text-sky-100 mb-3">
             Readability Metrics & Feature Extraction
           </h3>
 
@@ -220,7 +220,7 @@ export default function MethodsSection() {
 
         {/* 2. Transformations */}
         <div>
-          <h3 className="text-xl font-semibold text-slate-100 mb-3">
+          <h3 className="text-xl font-semibold text-violet-300 mb-3">
             Log Transformations
           </h3>
           <p className="mb-3 text-slate-100">
@@ -268,7 +268,7 @@ export default function MethodsSection() {
             </div>
 
             <div className="bg-slate-50 border border-slate-200 rounded-xl p-4">
-              <p className="text-2xl font-bold text-emerald-600">
+              <p className="text-2xl font-bold text-slate-900">
                 14,776
               </p>
               <p className="text-sm text-emerald-800 mt-2">

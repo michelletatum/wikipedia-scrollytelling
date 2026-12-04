@@ -1,54 +1,3 @@
-// export default function HeroSection() {
-
-//   return (
-
-//     <section
-//       className="
-//       min-h-screen
-//       flex
-//       items-center
-//       justify-center
-//       bg-[#0f172a]
-//       text-white"
-//     >
-
-//       <div>
-
-//         <h1
-//           className="
-//           text-6xl
-//           font-bold"
-//         >
-
-//           Beyond the Hyperlinks: Analyzing Wikipedia with Readability and Topic Models
-
-//         </h1>
-
-//         <p
-//           className="mt-5"
-//         >
-//           What article readability characteristics are associated with higher readership of Wikipedia articles?
-//         </p>
-
-//         <p
-//           className="mt-5"
-//         >
-//           Which topics are most strongly associated with high readability, and do these topics have any similarities with high readership topics?  
-//         </p>
-
-//         <h4>
-//           Created for CS 5909 Natural Language Processing
-//         </h4>
-
-//         <h4>
-//           To follow along, visit: mtatum.w3.uvm.edu
-//          </h4>
-//       </div>
-
-//     </section>
-//   );
-// }
-
 export default function HeroSection() {
   return (
     <section
@@ -77,7 +26,7 @@ export default function HeroSection() {
         <span
           className="
             inline-block
-            rounded-full
+            squared-full
             border
             border-indigo-400/30
             bg-indigo-500/10
@@ -111,7 +60,7 @@ export default function HeroSection() {
           </span>
         </h1>
 
-        {/* <p
+        <p
           className="
             mx-auto
             mt-8
@@ -121,10 +70,21 @@ export default function HeroSection() {
             leading-relaxed
           "
         >
-          Exploring how readability influences Wikipedia readership
-          and identifying the topics most strongly associated with
-          highly readable and highly viewed articles.
-        </p> */}
+          What article readability characteristics are associated with higher readership of Wikipedia articles?
+        </p>
+
+        <p
+          className="
+            mx-auto
+            mt-8
+            max-w-3xl
+            text-xl
+            text-slate-300
+            leading-relaxed
+          "
+        >
+          Which topics are most strongly associated with high readability, and do these topics have any similarities with high readership topics?
+        </p>
 
         {/* <div
           className="
@@ -180,7 +140,7 @@ export default function HeroSection() {
               hover:border-slate-400
             "
           >
-            Visit Project Site
+            Visit Project Site: mtatum.w3.uvm.edu
           </a>
         </div>
 
